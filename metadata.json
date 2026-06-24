@@ -1,0 +1,8 @@
+{
+  "name": "管理支持智能体移动端",
+  "description": "华创证券投行组织者专属数字助理，现代金融轻奢风设计",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
