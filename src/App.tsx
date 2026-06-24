@@ -57,7 +57,7 @@ export default function App() {
         {/* Main Content Area (Scrollable) */}
         <div
           className={`flex-1 scrollbar-hide flex flex-col min-h-0 ${
-            currentView === "institutional_client"
+            currentView === "institutional_client" || currentView === "business_analysis"
               ? "overflow-hidden"
               : "overflow-y-auto pb-[80px]"
           }`}
@@ -77,12 +77,6 @@ export default function App() {
                 资金穿透建设中...
               </div>
             )}
-            {currentView === "business_analysis" && (
-              <BusinessAnalysisPage
-                key="business_analysis"
-                onBack={() => setCurrentView("apps_entry")}
-              />
-            )}
             {currentView === "risk_alerts" && (
               <RiskAlertsPage
                 key="risk_alerts"
@@ -93,6 +87,13 @@ export default function App() {
             {currentView === "institutional_client" && (
               <InstitutionalClientPage
                 key="institutional_client"
+                onBack={() => setCurrentView("apps_entry")}
+                onTaskSelect={(task) => {}}
+              />
+            )}
+            {currentView === "business_analysis" && (
+              <BusinessAnalysisPage
+                key="business_analysis"
                 onBack={() => setCurrentView("apps_entry")}
                 onTaskSelect={(task) => {}}
               />
